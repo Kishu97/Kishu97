@@ -37,9 +37,7 @@ My journey is all about **storytelling with data** — whether it’s through vi
 ---
 
 ## 📬 Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)  
-[![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/yourchannel)  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/yourprofile)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupam-anand-8778b71a8/)   
 
 ---
 
